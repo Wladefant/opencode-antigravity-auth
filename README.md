@@ -667,6 +667,7 @@ See the full [Troubleshooting Guide](docs/TROUBLESHOOTING.md) for solutions to c
 
 ## Documentation
 
+- **[Complete Features Guide](FEATURES.md)** — Comprehensive overview of every feature, orchestration, fallback systems, and account management
 - [Configuration](docs/CONFIGURATION.md) — All configuration options
 - [Multi-Account](docs/MULTI-ACCOUNT.md) — Load balancing, dual quota pools, account storage
 - [Model Variants](docs/MODEL-VARIANTS.md) — Thinking budgets and variant system
